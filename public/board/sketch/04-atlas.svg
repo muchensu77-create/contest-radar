@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" fill="none" stroke="#2A2724" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<!-- 04 地域分布 ATLAS：左侧场数统计和国家条形，右侧行程表 -->
+<path pathLength="1" stroke-width="2.2" d="M17.1 20.7C19.5 18.5 22.7 15.9 24 14.7M23.8 15.3C22.9 22.1 21 29.6 20.7 40.1M42.6 22.6C42 23.5 40.6 27.5 39.1 28.1C37.6 28.8 35 27.4 33.6 26.4C32.1 25.4 30.4 23.8 30.4 22.1C30.3 20.5 32 17.9 33.3 16.5C34.6 15.1 36.4 13.9 38.1 13.8C39.8 13.7 42.5 14.3 43.4 15.8C44.2 17.3 43.5 19.9 43.2 22.7C42.9 25.5 42.6 29.8 41.7 32.6C40.9 35.4 39.7 38.4 38.1 39.8C36.6 41.1 33.7 41 32.2 40.8C30.6 40.6 29.4 39.1 28.8 38.7"/>
+<path pathLength="1" stroke-width="0.9" d="M48 35.6q1.4-1.5 3 .3q1.2 1.3 2 .2q1.5-1.4 3.1.3q1.3 1.7 2.9-.5M62.4 35.9q.8-.8 2.1.5q.7 1.3 2.2 0q.9-2.3 2.3.1q1.6 1 3-.3q1.7-.8 2.9.3q1.1.8 2.7-.4"/>
+<path pathLength="1" stroke-width="0.9" stroke-opacity="0.7" d="M12.9 53.1C48.5 51.7 81.4 52 97.7 52M14.6 76.5C47.1 74.5 79.8 75.5 98.4 75M55.9 51.8C57 71.9 56.1 90.2 57.1 100.4M13.2 99.2C46.8 100.9 81.6 100.8 97.4 99.5"/>
+<path pathLength="1" stroke-width="1.5" d="M23.7 59.9C23.3 59.9 22.6 59.1 21.9 59.3C21.2 59.6 20.1 60.6 19.6 61.5C19.1 62.3 18.9 63.7 18.8 64.7C18.8 65.7 19 66.8 19.3 67.4C19.6 68.1 19.8 68.8 20.4 68.8C21 68.8 22.3 67.9 22.8 67.4C23.3 66.9 23.8 66.4 23.6 65.8C23.5 65.3 22.6 64.5 22.1 64.1C21.5 63.8 20.7 63.5 20.1 63.7C19.5 63.9 18.7 64.9 18.5 65.3"/>
+<path pathLength="1" stroke-width="1.5" d="M61.4 60.7C62.2 59.7 63.2 58.9 63.7 58.4M63.8 58.3C63.4 61 63.2 63.4 62.2 68.5M67.2 60.4C67.5 60.3 68.4 59.4 69.1 59.4C69.7 59.4 70.6 60.1 71 60.6C71.3 61 71.5 61.6 71.1 62.2C70.6 62.9 68.7 64 68.3 64.4M68.5 63.9C68.8 64.2 70.3 65 70.8 65.7C71.2 66.3 71.5 67.2 71.2 67.9C70.8 68.5 69.5 69.6 68.6 69.7C67.6 69.8 66.1 68.6 65.6 68.5"/>
+<path pathLength="1" stroke-width="1.5" d="M18.8 85.8C19.1 85.4 20.5 83.7 21.2 83.3C22 82.9 22.7 83.2 23.2 83.4C23.7 83.7 24.1 84.5 24.2 85.1C24.2 85.8 24.4 85.9 23.4 87.3C22.4 88.7 19.3 92.5 18.3 93.5M18 93.5C20.1 93.4 22.3 93.6 23 93.5M26.7 84.3C27 84 28.5 83 29.2 82.9C29.9 82.8 30.7 83.3 31 83.9C31.3 84.5 31.3 85.7 30.8 86.5C30.4 87.3 28.7 88.4 28.3 88.6M28.5 88.8C28.8 89 30.1 88.8 30.5 89.4C30.9 90 31.3 91.9 30.8 92.6C30.4 93.3 28.7 93.6 27.8 93.7C26.9 93.7 25.7 93 25.3 92.9"/>
+<path pathLength="1" stroke-width="1.5" d="M66.2 83.5C65.8 83.3 64.8 82.3 64 82.5C63.3 82.8 62.2 83.8 61.6 84.9C61.1 86.1 60.7 88.4 60.6 89.5C60.5 90.7 60.7 91.3 61.1 91.9C61.5 92.5 62.1 92.9 62.8 93C63.5 93 64.7 92.6 65.2 92.1C65.7 91.6 66.1 90.7 66.1 90.1C66 89.5 65.3 88.6 64.8 88.3C64.2 88 63.3 88 62.7 88.2C62.1 88.4 61.5 89.5 61.2 89.7"/>
+<path pathLength="1" stroke-width="1.8" d="M13.3 120.4C47.1 121 80.4 119.9 97.1 119M13.3 119.6C32.8 121.4 51.4 120.7 97.2 120.9"/>
+<path pathLength="1" stroke-width="2.2" d="M41.3 131.7C56.9 131.7 71.1 131.7 78.1 132.6M42 149.5C52.6 149.6 62.7 148.9 67.5 148.3M42.4 165.8C46.8 166 51.3 166.1 54.3 165.8M41.9 183.2C45.9 182.7 50.3 183.2 51.9 183M42.1 199.9C44.2 200.1 46.8 200.2 48.2 200.1M41.8 217.1C44.2 216.9 46.7 216.8 48 217.2"/>
+<path pathLength="1" stroke-width="0.9" stroke-opacity="0.5" d="M14.5 139.1C47 139.5 80.1 140 98.8 139.9M13.4 157.1C46.6 157.4 81.5 157.1 98 157.3M14.2 173.1C48.3 173.4 81 174.2 97.2 174.7M13.1 191C48 191.3 80.4 191.2 98.4 190.1M13.9 209C47.7 208.3 81.8 209.3 97.6 207.5M14.8 225C47.4 224.3 81.3 224.4 98.8 224.9"/>
+<path pathLength="1" stroke-width="0.9" d="M16 132q1.4-1.4 2.8.1q1.4 1 3.1.1q1.5-1.5 2.5.3q1.2 1.1 2.1-.7M30.3 131.7q1.4-.6 2.8.4"/>
+<path pathLength="1" stroke-width="0.9" d="M16 148.8q1.2-1.8 2.4.2q1.4 1.1 2.1.4q1.6-1.5 2.6.2q.8.7 2-.4M28.8 149.3q1.8-1 3-.6q1.4 1.4 3.2 0"/>
+<path pathLength="1" stroke-width="0.9" d="M16 165.8q1.1-1.2 2.3.7q1.6 2.1 3.1 0q1.5-1.5 2.6-.5q1.6 1.7 2.6-.4q1.2-1.2 2.7.5"/>
+<path pathLength="1" stroke-width="0.9" d="M16 183q1.1-1.5 2.6.1q1.3 2.2 3 .4q1.3-1.2 2-.8q1.6.9 2.9.4M30.2 183q1.4-.6 2.2.3q.9 1.3 2.3-.7"/>
+<path pathLength="1" stroke-width="0.9" d="M16 200.3q1.1-2.2 2-.3q1.4 2 2.8-.2q1.5-2.2 2.3-.2q1.5 2 3.2.7q1.3-.9 2.8-.3q1.6 1.9 3-.3"/>
+<path pathLength="1" stroke-width="0.9" d="M16 216.9q1.3-1.9 2 .5q.8.6 2.4-.4q1.3-2.1 2.2-.1q1.5 1.1 2.2.5q1.2-2.4 2.1-.7q1.1 2.2 2.3.6q1.2-1.6 2.8-.2q1.3 1.2 3-.2"/>
+<path pathLength="1" stroke-width="1" stroke-opacity="0.6" d="M106.4 5C109.2 98.6 106.4 187.8 105 234.4"/>
+<!-- 右侧行程表：月份竖线，每行一个截止点、一段连线、一段比赛日 -->
+<path pathLength="1" stroke-width="1.5" d="M117.6 15.4Q211.4 15.7 305.4 16.9"/>
+<path pathLength="1" stroke-width="1.5" d="M118.6 224.4Q213.6 222.8 306.1 222.7"/>
+<path pathLength="1" stroke-width="1.2" d="M117.5 15.4Q116.8 121.0 119.5 224.4"/>
+<path pathLength="1" stroke-width="1.2" d="M306.4 16.6Q304.4 120.3 305.3 223.5"/>
+<path pathLength="1" stroke-width="1.1" d="M118.5 37.4Q212.6 37.9 306.0 36.5"/>
+<path pathLength="1" stroke-width="0.7" stroke-opacity="0.45" d="M156.0 36.4Q158.6 130.9 156.1 222.7"/>
+<path pathLength="1" stroke-width="0.7" stroke-opacity="0.45" d="M194.6 37.1Q196.3 130.8 194.0 222.9"/>
+<path pathLength="1" stroke-width="0.7" stroke-opacity="0.45" d="M232.1 36.9Q230.0 129.5 232.4 222.4"/>
+<path pathLength="1" stroke-width="0.7" stroke-opacity="0.45" d="M269.4 37.2Q268.7 130.1 270.0 222.8"/>
+<path pathLength="1" stroke-width="0.7" stroke-opacity="0.5" d="M120.7 69.6Q211.5 69.3 304.2 69.7"/>
+<path pathLength="1" stroke-width="0.9" d="M139.8 58.3Q171.9 58.1 206.6 57.4"/>
+<path pathLength="1" stroke-width="2.6" d="M132.5 58.0C132.8 53.84 139.2 53.84 139.0 58.0C139.2 62.16 132.8 62.16 132.8 58.2"/>
+<path pathLength="1" stroke-width="1.2" d="M206.2 52.6Q211.5 52.2 218.9 52.4"/>
+<path pathLength="1" stroke-width="1.2" d="M219.3 53.6Q221.7 58.6 219.6 62.3"/>
+<path pathLength="1" stroke-width="1.2" d="M218.7 63.7Q214.2 62.8 206.6 63.2"/>
+<path pathLength="1" stroke-width="1.2" d="M206.4 62.7Q204.1 57.9 205.5 52.8"/>
+<path pathLength="1" stroke-width="0.8" d="M207.6 62.3Q205.1 56.9 208.5 53.9"/>
+<path pathLength="1" stroke-width="0.8" d="M209.4 62.2Q208.2 59.2 211.5 53.1"/>
+<path pathLength="1" stroke-width="0.8" d="M211.6 61.9Q211.2 58.4 213.7 52.9"/>
+<path pathLength="1" stroke-width="0.8" d="M214.8 62.1Q218.8 57.1 216.8 53.9"/>
+<path pathLength="1" stroke-width="0.8" d="M217.3 63.2Q218.3 57.4 219.3 52.9"/>
+<path pathLength="1" stroke-width="0.7" stroke-opacity="0.5" d="M119.9 94.1Q214.3 95.3 304.0 93.8"/>
+<path pathLength="1" stroke-width="0.9" d="M150.7 82.1Q165.7 81.9 184.5 82.0"/>
+<path pathLength="1" stroke-width="2.6" d="M143.5 82.5C143.8 78.34 150.2 78.34 150.5 82.5C150.2 86.66 143.8 86.66 143.8 82.6"/>
+<path pathLength="1" stroke-width="1.2" d="M184.7 77.4Q192.9 77.9 197.4 77.8"/>
+<path pathLength="1" stroke-width="1.2" d="M197.0 76.9Q195.3 83.4 197.6 88.1"/>
+<path pathLength="1" stroke-width="1.2" d="M196.8 87.7Q192.3 87.8 184.4 87.5"/>
+<path pathLength="1" stroke-width="1.2" d="M184.2 87.8Q182.6 83.5 184.6 76.9"/>
+<path pathLength="1" stroke-width="0.8" d="M185.7 87.6Q187.0 81.4 187.6 77.5"/>
+<path pathLength="1" stroke-width="0.8" d="M188.3 87.2Q186.0 81.7 189.8 78.1"/>
+<path pathLength="1" stroke-width="0.8" d="M190.5 87.6Q189.5 81.3 192.8 77.3"/>
+<path pathLength="1" stroke-width="0.8" d="M193.3 86.5Q195.7 83.2 195.3 78.1"/>
+<path pathLength="1" stroke-width="0.8" d="M195.9 86.6Q197.4 82.1 197.9 78.4"/>
+<path pathLength="1" stroke-width="0.7" stroke-opacity="0.5" d="M120.0 119.0Q209.2 117.9 304.1 119.0"/>
+<path pathLength="1" stroke-width="0.9" d="M166.5 107.2Q204.8 106.7 248.4 107.0"/>
+<path pathLength="1" stroke-width="2.6" d="M158.5 107.0C158.8 102.84 165.2 102.84 165.4 107.0C165.2 111.16 158.8 111.16 158.8 107.3"/>
+<path pathLength="1" stroke-width="1.2" d="M247.4 102.1Q253.8 102.7 260.7 101.6"/>
+<path pathLength="1" stroke-width="1.2" d="M261.0 102.7Q258.6 106.1 261.2 112.5"/>
+<path pathLength="1" stroke-width="1.2" d="M261.0 111.9Q256.6 112.7 247.4 112.5"/>
+<path pathLength="1" stroke-width="1.2" d="M247.6 111.7Q250.0 106.8 248.4 101.5"/>
+<path pathLength="1" stroke-width="0.8" d="M249.5 111.0Q247.9 107.0 250.8 102.6"/>
+<path pathLength="1" stroke-width="0.8" d="M252.2 111.8Q249.6 106.5 253.7 102.5"/>
+<path pathLength="1" stroke-width="0.8" d="M254.5 111.5Q252.7 106.4 256.7 102.3"/>
+<path pathLength="1" stroke-width="0.8" d="M257.2 112.2Q258.6 107.4 259.0 102.2"/>
+<path pathLength="1" stroke-width="0.8" d="M260.0 111.5Q262.9 106.5 261.9 102.9"/>
+<path pathLength="1" stroke-width="0.7" stroke-opacity="0.5" d="M120.2 143.4Q209.8 144.2 303.8 143.7"/>
+<path pathLength="1" stroke-width="0.9" d="M136.5 130.9Q177.4 132.2 221.5 132.1"/>
+<path pathLength="1" stroke-width="2.6" d="M129.7 131.5C129.8 127.34 136.2 127.34 136.2 131.5C136.2 135.66 129.8 135.66 129.8 131.4"/>
+<path pathLength="1" stroke-width="1.2" d="M222.2 125.9Q227.9 127.5 234.6 126.7"/>
+<path pathLength="1" stroke-width="1.2" d="M234.8 126.2Q232.1 130.3 235.6 137.0"/>
+<path pathLength="1" stroke-width="1.2" d="M235.4 136.9Q231.2 135.7 222.1 136.5"/>
+<path pathLength="1" stroke-width="1.2" d="M222.1 137.1Q223.6 132.6 221.5 126.7"/>
+<path pathLength="1" stroke-width="0.8" d="M223.2 136.3Q224.7 132.3 224.7 127.6"/>
+<path pathLength="1" stroke-width="0.8" d="M225.5 136.1Q229.0 132.0 227.3 126.6"/>
+<path pathLength="1" stroke-width="0.8" d="M228.0 136.2Q232.2 132.5 230.1 126.9"/>
+<path pathLength="1" stroke-width="0.8" d="M231.2 135.7Q231.3 130.3 232.4 127.1"/>
+<path pathLength="1" stroke-width="0.8" d="M233.7 136.2Q233.6 132.6 235.6 126.5"/>
+<path pathLength="1" stroke-width="0.7" stroke-opacity="0.5" d="M119.4 168.7Q214.9 169.0 304.1 167.7"/>
+<path pathLength="1" stroke-width="0.9" d="M181.4 155.7Q220.3 157.0 262.5 156.4"/>
+<path pathLength="1" stroke-width="2.6" d="M174.6 156.0C174.8 151.84 181.2 151.84 181.0 156.0C181.2 160.16 174.8 160.16 174.8 155.8"/>
+<path pathLength="1" stroke-width="1.2" d="M262.6 150.5Q270.2 151.4 275.1 151.6"/>
+<path pathLength="1" stroke-width="1.2" d="M274.7 151.0Q272.9 155.0 274.3 160.7"/>
+<path pathLength="1" stroke-width="1.2" d="M274.5 160.4Q271.5 160.5 262.5 161.3"/>
+<path pathLength="1" stroke-width="1.2" d="M262.3 161.2Q264.7 156.9 262.3 151.1"/>
+<path pathLength="1" stroke-width="0.8" d="M263.3 160.8Q264.3 156.0 264.5 152.0"/>
+<path pathLength="1" stroke-width="0.8" d="M265.6 159.9Q264.6 156.9 267.3 151.3"/>
+<path pathLength="1" stroke-width="0.8" d="M268.5 161.0Q268.2 155.7 270.1 150.8"/>
+<path pathLength="1" stroke-width="0.8" d="M271.3 159.8Q274.6 155.2 272.3 152.0"/>
+<path pathLength="1" stroke-width="0.8" d="M273.9 160.1Q274.7 155.9 275.7 151.1"/>
+<path pathLength="1" stroke-width="0.7" stroke-opacity="0.5" d="M120.5 193.2Q213.2 193.5 304.6 192.3"/>
+<path pathLength="1" stroke-width="0.9" d="M145.5 181.0Q213.0 179.6 280.2 181.1"/>
+<path pathLength="1" stroke-width="2.6" d="M137.7 180.5C137.8 176.34 144.2 176.34 144.3 180.5C144.2 184.66 137.8 184.66 137.8 180.8"/>
+<path pathLength="1" stroke-width="1.2" d="M280.1 174.9Q287.3 174.9 293.5 175.7"/>
+<path pathLength="1" stroke-width="1.2" d="M292.7 176.1Q293.8 180.1 293.5 186.0"/>
+<path pathLength="1" stroke-width="1.2" d="M293.6 186.0Q287.5 186.0 280.1 185.5"/>
+<path pathLength="1" stroke-width="1.2" d="M280.7 185.3Q277.5 181.0 280.0 175.6"/>
+<path pathLength="1" stroke-width="0.8" d="M281.1 184.6Q280.2 179.5 283.4 176.6"/>
+<path pathLength="1" stroke-width="0.8" d="M283.9 184.5Q287.5 181.3 285.6 175.3"/>
+<path pathLength="1" stroke-width="0.8" d="M286.7 185.2Q287.9 179.3 288.5 175.3"/>
+<path pathLength="1" stroke-width="0.8" d="M288.8 184.5Q289.0 181.4 291.1 176.4"/>
+<path pathLength="1" stroke-width="0.8" d="M291.1 184.8Q293.0 179.4 293.3 176.7"/>
+<path pathLength="1" stroke-width="0.7" stroke-opacity="0.5" d="M120.4 217.5Q210.8 217.5 304.4 217.3"/>
+<path pathLength="1" stroke-width="0.9" d="M206.9 204.5Q244.6 205.9 288.6 204.7"/>
+<path pathLength="1" stroke-width="2.6" d="M200.0 205.0C199.8 200.84 206.2 200.84 206.1 205.0C206.2 209.16 199.8 209.16 199.8 205.1"/>
+<path pathLength="1" stroke-width="1.2" d="M288.5 199.7Q295.2 199.4 301.0 199.3"/>
+<path pathLength="1" stroke-width="1.2" d="M300.7 199.7Q303.5 204.1 301.4 209.4"/>
+<path pathLength="1" stroke-width="1.2" d="M301.7 209.5Q292.1 209.3 288.6 210.2"/>
+<path pathLength="1" stroke-width="1.2" d="M288.5 210.0Q285.7 204.6 287.9 200.7"/>
+<path pathLength="1" stroke-width="0.8" d="M288.5 209.1Q292.1 204.1 291.7 200.2"/>
+<path pathLength="1" stroke-width="0.8" d="M291.7 209.7Q295.0 204.0 294.1 200.1"/>
+<path pathLength="1" stroke-width="0.8" d="M294.5 208.8Q296.8 204.2 295.8 199.8"/>
+<path pathLength="1" stroke-width="0.8" d="M296.6 209.3Q300.7 205.3 298.6 201.2"/>
+<path pathLength="1" stroke-width="0.8" d="M298.9 209.1Q303.1 206.1 301.7 201.2"/>
+<path pathLength="1" stroke-width="1.1" d="M131.4 27.6Q138.2 27.4 142.5 26.4"/>
+<path pathLength="1" stroke-width="1.1" d="M169.6 26.5Q174.9 27.1 180.1 26.8"/>
+<path pathLength="1" stroke-width="1.1" d="M208.3 27.5Q214.6 25.9 217.5 26.6"/>
+<path pathLength="1" stroke-width="1.1" d="M245.6 27.1Q249.2 27.3 255.8 26.8"/>
+<path pathLength="1" stroke-width="1.1" d="M282.3 27.6Q285.1 26.6 292.7 26.6"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 102">
+<!--
+回形针 paperclip.svg（实现者 B2）
+viewBox 0 0 36 102，透明底，竖放、开口朝上。建议显示 20px 宽（约 57px 高）。
+别住便利贴的方法：让回形针上半段（y 10 到 45）露在便利贴上边缘之上，下半段压在纸上；
+  回形针整体可旋转 -8 到 8 度。外圈最宽 x 6 到 30，顶部弯在 y 10，底部弯在 y 99。
+-->
+<path d="M12 31V79A6 6 0 0 0 24 79V19A9 9 0 0 0 6 19V87A12 12 0 0 0 30 87V27" transform="translate(1.6 2.2)" fill="none" stroke="#2A2420" stroke-width="2.6" stroke-linecap="round" opacity=".1"/><path d="M12 31V79A6 6 0 0 0 24 79V19A9 9 0 0 0 6 19V87A12 12 0 0 0 30 87V27" fill="none" stroke="#3A3632" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 31V79A6 6 0 0 0 24 79V19A9 9 0 0 0 6 19V87A12 12 0 0 0 30 87V27" fill="none" stroke="#8A847C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 31V79A6 6 0 0 0 24 79V19A9 9 0 0 0 6 19V87A12 12 0 0 0 30 87V27" transform="translate(-.35 -.3)" fill="none" stroke="#F4F2EE" stroke-width=".6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

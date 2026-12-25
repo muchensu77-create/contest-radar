@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 106">
+<!--
+拍立得 polaroid.svg（实现者 B2）
+viewBox 0 0 88 106，透明底，纸面很白（#FFFEFB），细灰边。建议显示约 96px 宽（从 180px 宽的相机吐出时）。
+画面区（未显影的灰白）：x 6.5 到 80.5，y 6.5 到 80.5（74 x 74）。显影内容叠在这个方框里。
+下方写字区：x 8 到 79，y 84 到 98（比赛名、剩余天数）。
+右下有 1px 左右的淡投影。
+-->
+<rect x="1.4" y="2.2" width="86" height="103.4" rx="1.4" fill="#2A2420" opacity=".06"/><rect x=".5" y=".5" width="86" height="103.4" rx="1.2" fill="#FFFEFB" stroke="#D8D2C7" stroke-width=".45"/><rect x="6.5" y="6.5" width="74" height="74" fill="#E7E5E0"/><path d="M6.5 6.5H80.5" stroke="#C9C4BB" stroke-width=".6"/><path d="M6.5 6.5V80.5" stroke="#D2CDC4" stroke-width=".4"/><rect x="6.5" y="6.5" width="74" height="74" fill="none" stroke="#CFC9BF" stroke-width=".35"/><path d="M10 99.6H77" stroke="#ECE8E0" stroke-width=".4"/>
+</svg>

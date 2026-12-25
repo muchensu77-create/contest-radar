@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>比赛雷达</title>
+<meta name="description" content="国内外黑客松和 AI 比赛的筛选与比较">
+<link rel="icon" href="data:,">
+<!-- 按页面预加载字体：首页五个（不含思源黑体），子页三个。href 要和 fonts.css 里的 URL 一字不差，否则会下载两次；
+     重新生成字体后这里的 ?v= 和 fonts.css 一起换 -->
+<script>(function () {
+  var d = document.documentElement, home = location.hash.length < 2, v = "?v=20261112b", vk = "?v=20261113a", vn = "?v=20261225a";
+  if (/[?&]vt=B(&|$)/.test(location.search)) d.dataset.mode = "dossier"; // 转场方案 B，transition.js 也会设
+  // 待用户选的方案：?nb=32 首页本子固定 3:2
+  if (/[?&]nb=32(&|$)/.test(location.search)) d.dataset.nb = "32";
+  var f = home ? ["caslon", "pinyon", "chomsky", "kx-home"] : ["ns", "kx-sub", "caslon"];
+  // 康熙体子集（kx-）2026-11-13 新生成，版本号单独一个
+  for (var i = 0; i < f.length; i++) document.write('<link rel="preload" href="fonts/' + f[i] + '.woff2' + (/^kx-/.test(f[i]) ? vk : f[i] === "ns" ? vn : v) + '" as="font" type="font/woff2" crossorigin>');
+  // 直接打开总览（含价值分布图）时 three.js 马上要用，先下载；首页和其他子页在空闲时才加载它
+  var h = location.hash.slice(1);
+  if (!home && !/^(list|geo)(\/|$)/.test(h)) document.write('<link rel="modulepreload" href="vendor/three.module.min.js">');
+})();</script>
+<link rel="stylesheet" href="fonts.css?v=20261113a">
+<link rel="stylesheet" href="board.css?v=20261113c">
+<link rel="stylesheet" href="style.css?v=20261113b">
+<link rel="stylesheet" href="transition.css?v=20261112g">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+</head>
+<body data-page="overview">
+<!-- 没有 hash 时首页是手记：先标在 body 上，board.css 据此在第一帧就藏起书眉、页签和总览 -->
+<script>if (location.hash.length < 2) document.body.dataset.page = "board";</script>
+
+<main id="top">
+  <!-- 手记首页，内容由 board.js 生成 -->
+  <div class="page" id="pgBoard"></div>
+
+  <!-- 子页。方案 A 里 .dossier 是 display:contents，不占盒子；方案 B 里它是盖在手记上的卷宗，滚动容器从 window 换成它 -->
+  <div class="dossier" id="dossier">
+    <div class="site-head" id="siteHead">
+      <div class="rh"><div class="wrap rh-in">
+        <a class="back-board" href="#" data-page="board"><svg class="ic-book" viewBox="0 0 18 14" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M1 2.5h7.2c.5 0 .8.3.8.8V13M17 2.5H9.8c-.5 0-.8.3-.8.8V13M1 2.5V12h7.5M17 2.5V12H9.5"/></svg>回手记</a>
+        <span class="brand">比赛雷达</span>
+        <span class="rh-meta" id="rhMeta"></span>
+      </div></div>
+      <header class="nav" id="siteNav">
+        <nav class="tabs wrap" aria-label="案卷页签">
+          <a href="#picks" data-sec="picks" data-n="1" data-short="关注"><b>01</b><span>重点关注</span></a>
+          <a href="#map" data-sec="map" data-n="2" data-short="分布"><b>02</b><span>价值分布</span></a>
+          <a href="#axes9" data-sec="axes9" data-n="3" data-short="对比"><b>03</b><span>指标对比</span></a>
+          <i class="tabs-sep" aria-hidden="true"></i>
+          <a href="#geo" data-page="geo" data-n="4" data-short="地点"><b>04</b><span>地域分布</span></a>
+          <a href="#list" data-page="list" data-n="5" data-short="清单"><b>05</b><span>赛事清单</span></a>
+          <button type="button" class="tab-rules" data-n="6" data-short="细则" data-rules><b>06</b><span>评分细则</span></button>
+          <i class="nav-ink" aria-hidden="true"></i>
+          <button type="button" class="tab-index" aria-haspopup="dialog" aria-controls="toc">目录</button>
+        </nav>
+        <div class="dbl" aria-hidden="true"></div>
+      </header>
+    </div>
+
+    <div class="filters" id="filters">
+      <div class="wrap filters-in">
+        <div class="seg" data-f="region" role="group" aria-label="地区"><button data-v="全部" aria-pressed="true">全部</button><button data-v="国内" aria-pressed="false">国内</button><button data-v="国际" aria-pressed="false">国际</button></div>
+        <div class="seg" data-f="format" role="group" aria-label="形式"><button data-v="全部" aria-pressed="true">线上线下</button><button data-v="线下" aria-pressed="false">线下</button><button data-v="线上" aria-pressed="false">线上</button></div>
+        <select id="fDomain" aria-label="方向"><option value="">全部方向</option></select>
+        <label class="tick"><input type="checkbox" id="fTravel">管吃住或路费</label>
+        <input id="fQ" type="search" placeholder="搜名字或城市" aria-label="搜索比赛">
+        <span class="shown" id="shown"></span>
+      </div>
+    </div>
+
+    <div class="page" id="pgOverview">
+      <section class="wrap sec first" id="picks">
+        <header class="sec-head">
+          <span class="exh-thumb" data-n="1" aria-hidden="true"></span>
+          <div class="sh-t">
+            <p class="exh">Exhibit 01</p>
+            <h2 tabindex="-1">重点关注</h2>
+          </div>
+        </header>
+        <div class="dbl" aria-hidden="true"></div>
+        <div class="picks">
+          <div class="pick pk"><h3><span class="rn">I.</span><span class="t">马上截止</span></h3><ol id="pkDue"></ol></div>
+          <div class="pick pk"><h3><span class="rn">II.</span><span class="t">价值最高</span></h3><ol id="pkValue"></ol></div>
+          <div class="pick pk"><h3><span class="rn">III.</span><span class="t">管吃住或路费</span></h3><ol id="pkTravel"></ol></div>
+        </div>
+        <footer class="cont"><span>比赛雷达</span><span class="pg">1</span><a href="#map" data-sec="map">续见 <b><i>02</i> 价值分布</b></a></footer>
+      </section>
+
+      <section class="wrap sec" id="map">
+        <header class="sec-head">
+          <span class="exh-thumb" data-n="2" aria-hidden="true"></span>
+          <div class="sh-t">
+            <p class="exh">Exhibit 02</p>
+            <h2 tabindex="-1">价值分布</h2>
+          </div>
+          <a class="sec-more" href="#geo" data-page="geo">看地域分布</a>
+        </header>
+        <div class="dbl" aria-hidden="true"></div>
+        <div class="mapgrid">
+          <div>
+            <div class="plate chart-frame">
+              <div class="chart" id="chart">
+                <canvas id="gl" aria-label="比赛立体分布图，拖动旋转，点小球看详情"></canvas>
+                <!-- three.js 初始化完成前的占位：价值分布图的截图 -->
+                <img class="chart-ph" id="chartPh" src="board/real/02.webp?v=20261112b" alt="" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.6;pointer-events:none">
+                <div class="overlay" id="ticks" aria-hidden="true"></div>
+                <div class="overlay" id="labels" aria-hidden="true"></div>
+              </div>
+            </div>
+            <p class="cap fig-cap"><b>图二</b> 每个小球是一场比赛。拖动旋转，点小球看详情。</p>
+            <div class="clock ruler">
+              <button type="button" id="play" aria-label="播放时间">▶</button>
+              <button type="button" id="clockBtn" aria-haspopup="dialog" aria-expanded="false" aria-controls="cal"><span id="clockDate"></span></button>
+              <input type="range" id="clockIn" min="0" max="240" value="0" step="1" aria-label="日期">
+              <div class="cal" id="cal" role="dialog" aria-label="选择日期" hidden></div>
+            </div>
+          </div>
+          <aside class="side">
+            <h3>图例</h3>
+            <div class="legend" id="legend"></div>
+            <h3>坐标轴</h3>
+            <div class="axes" id="axesForm"></div>
+            <div class="card" id="card"></div>
+          </aside>
+        </div>
+        <footer class="cont"><span>比赛雷达</span><span class="pg">2</span><a href="#axes9" data-sec="axes9">续见 <b><i>03</i> 指标对比</b></a></footer>
+      </section>
+
+      <section class="black" id="axes9">
+        <div class="wrap">
+          <header class="sec-head">
+            <span class="exh-thumb" data-n="3" aria-hidden="true"></span>
+            <div class="sh-t">
+              <p class="exh">Exhibit 03</p>
+              <h2 tabindex="-1">指标对比</h2>
+            </div>
+            <button type="button" class="rules-btn" data-rules>评分细则</button>
+          </header>
+          <div class="dbl" aria-hidden="true"></div>
+          <div class="pc-lg">
+            <span><i class="ln hot"></i>14 天内截止</span>
+            <span><i class="ln"></i>14 天后截止</span>
+            <span><i class="ln none"></i>日期未定</span>
+            <span><i class="brk"></i>拖竖轴筛选，点轴取消</span>
+            <span>上端：分高、天数少</span>
+            <span>轴下滑块：权重</span>
+          </div>
+          <p class="pc-name" id="pcName">&nbsp;</p>
+          <div class="pc-scroll">
+            <div class="pc">
+              <svg id="pc" viewBox="0 0 1260 420" role="img" aria-label="九项指标平行坐标图"></svg>
+              <div class="pc-w" id="weights"></div>
+            </div>
+          </div>
+          <div class="presets" id="presets"></div>
+          <footer class="cont"><span>比赛雷达</span><span class="pg">3</span><a href="#list" data-page="list">续见 <b><i>05</i> 赛事清单</b></a></footer>
+        </div>
+      </section>
+    </div>
+
+    <div class="page" id="pgList" hidden>
+      <section class="wrap sec first" id="all">
+        <header class="sec-head">
+          <span class="exh-thumb" data-n="5" aria-hidden="true"></span>
+          <div class="sh-t">
+            <p class="exh">Exhibit 05</p>
+            <h2 tabindex="-1">赛事清单</h2>
+            <p class="stand" id="listStand"></p>
+            <p class="asof" id="asof" hidden>按 <b id="asofDate"></b> 计算，<button type="button" id="asofReset">回到今天</button></p>
+          </div>
+          <button type="button" class="rules-btn" data-rules>评分细则</button>
+        </header>
+        <div class="thead thd" aria-hidden="true"><span>分组</span><span>天数</span><span>比赛</span><span>方向</span><span>地点</span><span>奖金</span><span>差旅</span><span>价值</span></div>
+        <div class="dbl" aria-hidden="true"></div>
+        <div id="groups"></div>
+      </section>
+    </div>
+
+    <!-- 地域分布：第一次进入时才加载 places.css 和 places.js，内容由 places.js 填进来；
+         档案照片 .exh-thumb[data-n=4] 由 app.js 的 geoExhibit 在页面挂上后插进左栏，加载提示里不放 -->
+    <div class="page" id="pgGeo" hidden><p class="geo-wait">正在加载</p></div>
+  </div>
+</main>
+
+<!-- 方案 B：子页打开时盖在手记上的压暗层，点它等于“回手记” -->
+<div id="deskScrim" aria-hidden="true"></div>
+
+<dialog class="rules" id="rules" aria-labelledby="rulesH">
+  <div class="rules-in">
+    <button type="button" class="close" data-close aria-label="关闭"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13"/></svg></button>
+    <h3 id="rulesH">评分细则</h3>
+    <div class="dbl" aria-hidden="true"></div>
+    <p class="rules-lead">价值分：下面七项各打 0 到 10 分，按权重加权平均，折成 100 分。剩余天数不计入价值分。</p>
+    <table class="mtable">
+      <thead><tr><th class="c-no">条</th><th class="c-k">项目</th><th>怎么打分</th><th class="c-src">来源</th><th class="c-w">权重</th></tr></thead>
+      <tbody id="rulesBody">
+        <tr data-k="prize"><td class="c-no">第一条</td><td class="c-k">奖金</td><td>取头奖和奖池六分之一里大的那个，按对数折算，1 千元 0 分，50 万元 10 分</td><td class="c-src">官网数字</td><td class="c-w"></td></tr>
+        <tr data-k="travel"><td class="c-no">第二条</td><td class="c-k">差旅</td><td>全包机酒 10，部分报销 6，只管吃住 5，线上 4，未知 3，线下自费 1</td><td class="c-src">官网说明</td><td class="c-w"></td></tr>
+        <tr data-k="opportunity"><td class="c-no">第三条</td><td class="c-k">项目机会</td><td>投资、孵化、内推实习、采购落地、官方案例推广</td><td class="c-src">人工估计</td><td class="c-w"></td></tr>
+        <tr data-k="prestige"><td class="c-no">第四条</td><td class="c-k">含金量</td><td>主办方量级、往届规模、写进简历的认可度</td><td class="c-src">人工估计</td><td class="c-w"></td></tr>
+        <tr data-k="win"><td class="c-no">第五条</td><td class="c-k">获奖概率</td><td>奖项名额相对参赛队数，名额多、门槛高的分高</td><td class="c-src">人工估计</td><td class="c-w"></td></tr>
+        <tr data-k="fit"><td class="c-no">第六条</td><td class="c-k">方向匹配</td><td>和 AI 应用、Agent、Web 全栈的契合程度</td><td class="c-src">人工估计</td><td class="c-w"></td></tr>
+        <tr data-k="effort"><td class="c-no">第七条</td><td class="c-k">投入天数</td><td>天数越少分越高，包括路上的时间。1 天 10 分，30 天约 1 分</td><td class="c-src">人工估计</td><td class="c-w"></td></tr>
+      </tbody>
+    </table>
+    <div class="dbl" aria-hidden="true"></div>
+    <p class="foot" id="foot"></p>
+  </div>
+</dialog>
+
+<!-- 手机目录（<768px 时页签行的“目录”打开） -->
+<dialog class="toc" id="toc" aria-label="目录">
+  <button type="button" class="close" data-close aria-label="关闭"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13"/></svg></button>
+  <ol id="tocList">
+    <li style="--i:0"><a href="#picks" data-sec="picks"><b>01</b><span>重点关注</span><i class="ld" aria-hidden="true"></i><small data-c="picks"></small></a></li>
+    <li style="--i:1"><a href="#map" data-sec="map"><b>02</b><span>价值分布</span><i class="ld" aria-hidden="true"></i><small data-c="live"></small></a></li>
+    <li style="--i:2"><a href="#axes9" data-sec="axes9"><b>03</b><span>指标对比</span><i class="ld" aria-hidden="true"></i><small data-c="live"></small></a></li>
+    <li style="--i:3"><a href="#geo" data-page="geo"><b>04</b><span>地域分布</span><i class="ld" aria-hidden="true"></i><small data-c="offline"></small></a></li>
+    <li style="--i:4"><a href="#list" data-page="list"><b>05</b><span>赛事清单</span><i class="ld" aria-hidden="true"></i><small data-c="live"></small></a></li>
+    <li style="--i:5"><button type="button" data-rules><b>06</b><span>评分细则</span><i class="ld" aria-hidden="true"></i><small>7 项</small></button></li>
+    <li style="--i:6" class="toc-back"><a href="#" data-page="board"><span>回手记</span></a></li>
+  </ol>
+</dialog>
+
+<div class="scrim" id="scrim" hidden></div>
+<aside class="sheet" id="sheet" hidden role="dialog" aria-modal="true" aria-label="比赛详情">
+  <button id="close" class="sh-close" aria-label="关闭"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13"/></svg></button>
+  <div id="sheetBody"></div>
+</aside>
+
+<noscript>这个页面需要打开 JavaScript。</noscript>
+<!-- board.js 没有依赖，先执行，手记不等 three.js。app.js 只静态依赖 transition.js，
+     three.js 在 app.js 里按需 import：首页 load 后空闲时建场景，直接打开总览时马上建 -->
+<script type="module" src="board.js?v=20261225a"></script>
+<script type="module" src="app.js?v=20261225a"></script>
+</body>
+</html>

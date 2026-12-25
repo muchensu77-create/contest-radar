@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 160">
+<!--
+索引卡纸底 sticky.svg（实现者 B2），用于“06 评分细则”。纸很白（#FFFEFA），顶部一条淡红线，下面是很淡的横线，左边一条淡红竖线，右下角微微翘起。
+viewBox 0 0 220 160，透明底。建议显示 200px 宽（约 145px 高），可旋转 -3 到 3 度。
+可写字区域：
+  标题行（在红线上方）：x 30 到 204，y 10 到 31
+  正文：x 30 到 204，y 38 到 142（横线间距 13，从 y 48 开始，可按横线排字）
+回形针放在卡片上边缘，建议位置 x 150 到 175，回形针顶部高出卡片上沿约 18 个单位。
+-->
+<path d="M7.5 8.5H216V138Q211 146 199 153.5H7.5Z" fill="#2A2420" opacity=".07"/><path d="M196 150Q200 141 214 136L216.5 141Q206 146 200 155Z" fill="#2A2420" opacity=".05"/><path d="M6 6H214V136Q205 140 196 150H6Z" fill="#FFFEFA"/><path d="M14 34H206" stroke="#D9001B" stroke-width=".8" opacity=".55"/><path d="M14 48H206M14 61H206M14 74H206M14 87H206M14 100H206M14 113H206M14 126H206M14 139H192" stroke="#E8E3D9" stroke-width=".6"/><path d="M24 6V150" stroke="#F0CCD0" stroke-width=".5" opacity=".6"/><path d="M196 150Q201 140 214 136Q206 142 203.5 145.5Q200 147.5 196 150Z" fill="#F1EDE4" stroke="#D6CFC2" stroke-width=".4"/><path d="M6 6H214V136Q205 140 196 150H6Z" fill="none" stroke="#D6CFC2" stroke-width=".6"/>
+</svg>

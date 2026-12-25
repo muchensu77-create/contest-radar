@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 28">
+<!--
+黄铜圆钉 pin.svg（实现者 B2），俯视略带光照，右下有柔和落影。
+viewBox 0 0 28 28，透明底。建议显示 22px（钉帽直径约 12px）。
+钉帽圆心（红线端点、照片的 transform-origin）= (13, 12)，钉帽半径 7.6。
+  按 22px 显示时，钉帽圆心在元素内 (10.2px, 9.4px)，即元素左上角往右 46%、往下 43%。
+渐变 id：ppin-sh、ppin-hd、ppin-rim。同一页多次内联时 id 重复但内容相同，浏览器显示正常；
+  更稳妥的做法是用 <img src> 引用，或只内联一次后用 <use>。
+-->
+<defs><radialGradient id="ppin-sh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#2A2018" stop-opacity=".34"/><stop offset=".55" stop-color="#2A2018" stop-opacity=".14"/><stop offset="1" stop-color="#2A2018" stop-opacity="0"/></radialGradient><radialGradient id="ppin-hd" cx=".38" cy=".34" r=".72" fx=".32" fy=".28"><stop offset="0" stop-color="#FFF6D6"/><stop offset=".18" stop-color="#EBCF85"/><stop offset=".5" stop-color="#C29A45"/><stop offset=".82" stop-color="#8A6524"/><stop offset="1" stop-color="#5E4416"/></radialGradient><linearGradient id="ppin-rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF1C7" stop-opacity=".9"/><stop offset=".5" stop-color="#B98F3B" stop-opacity=".2"/><stop offset="1" stop-color="#4A350F" stop-opacity=".9"/></linearGradient></defs><ellipse cx="15.6" cy="16.4" rx="9.6" ry="8.6" fill="url(#ppin-sh)"/><circle cx="13" cy="12" r="7.6" fill="url(#ppin-hd)"/><circle cx="13" cy="12" r="7.2" fill="none" stroke="url(#ppin-rim)" stroke-width=".8"/><circle cx="13" cy="12" r="7.6" fill="none" stroke="#4A350F" stroke-width=".45" opacity=".7"/><circle cx="13" cy="12" r="4.6" fill="none" stroke="#FFF4D0" stroke-width=".35" opacity=".35"/><ellipse cx="10.6" cy="9.2" rx="2.4" ry="1.4" transform="rotate(-35 10.6 9.2)" fill="#FFFBEB" opacity=".85"/><circle cx="16.2" cy="15.4" r=".8" fill="#FFF1C7" opacity=".35"/>
+</svg>

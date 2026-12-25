@@ -1,0 +1,312 @@
+{
+ "jnc26": {
+  "name": "Junction China 2026",
+  "city": "Beijing",
+  "line": "Build a working demo in 40 hours on Xiaomi, Galbot or LLVISION tracks."
+ },
+ "hks26": {
+  "name": "Huairou Science City 48-Hour Hackathon",
+  "city": "Beijing",
+  "line": "Ship an AI-for-Science or agent product in 48 sealed hours."
+ },
+ "afg26": {
+  "name": "AI For Good Hackathon 2026 · Autumn",
+  "city": "Shanghai",
+  "line": "Build small tools for elders, the disabled, animals, nature or kids."
+ },
+ "qdr26": {
+  "name": "Qoder Campus Creativity Challenge 2026",
+  "city": "Online",
+  "line": "Build a public website with Qoder, deploy it on Qoder Sites."
+ },
+ "wak27": {
+  "name": "WAKEATHON 2027",
+  "city": "Chongqing",
+  "line": "Open theme, wake up with AI; finals at Jialing River Laboratory."
+ },
+ "pay26": {
+  "name": "Alipay AI Pay PAYATHON 2026",
+  "city": "Online",
+  "line": "Plug Alipay checkout into an AI app, skill or agent."
+ },
+ "emg26": {
+  "name": "Alipay Agent Emergence Award 2026",
+  "city": "Online",
+  "line": "Build an Alipay agent for daily chores or merchant service."
+ },
+ "asc26": {
+  "name": "Ascend AI Industry Challenge · Power Operators",
+  "city": "Guangzhou",
+  "line": "Write fast Ascend CANN operators for ten power-grid problems."
+ },
+ "olt26": {
+  "name": "OpenLET Embodied AI Challenge",
+  "city": "Online",
+  "line": "Train a humanoid robot in MuJoCo to finish three factory tasks."
+ },
+ "zht26": {
+  "name": "Zhihu LLM Complex Table Challenge",
+  "city": "Online",
+  "line": "Use Qwen models to read messy tables from scans and PDFs."
+ },
+ "txv26": {
+  "name": "Tencent Video Huolong AIGC Hackathon",
+  "city": "Hangzhou",
+  "line": "Make a complete AIGC short film on site in 48 hours."
+ },
+ "bil26": {
+  "name": "Bilibili AI Creation Open S2",
+  "city": "Online",
+  "line": "Build an interactive AI product and post a one-minute video."
+ },
+ "lqb27": {
+  "name": "18th Lanqiao Cup",
+  "city": "Provincial sites",
+  "line": "Sit timed exams in AI apps, agents or data analysis."
+ },
+ "hwa26": {
+  "name": "Huawei Developer Competition · AI Agent Track",
+  "city": "Online",
+  "line": "Build any agent app with Huawei CodeArts and show proof of use."
+ },
+ "xhs26": {
+  "name": "Huawei × Xiaohongshu Skill Challenge",
+  "city": "Online",
+  "line": "Write a reusable skill for Xiaohongshu and Huawei Cloud."
+ },
+ "hwe26": {
+  "name": "Huawei Embedded AI Challenge",
+  "city": "Online",
+  "line": "Write an autofocus peak search that needs as few queries as possible."
+ },
+ "bci26": {
+  "name": "Lingang Lab Invasive BCI Algorithm Challenge",
+  "city": "Online",
+  "line": "Compress or decode invasive brain signals across five tasks."
+ },
+ "mvr26": {
+  "name": "Meta VR Start Developer Competition 2026",
+  "city": "Online",
+  "line": "Ship a hands-only VR or MR app for Meta Quest."
+ },
+ "near6": {
+  "name": "NEAR Hackathon",
+  "city": "Online",
+  "line": "Prototype programmable money or AI agents that pay their own way on NEAR."
+ },
+ "atl26": {
+  "name": "Codegeist 2026",
+  "city": "Online",
+  "line": "Build a Forge app on Jira, Confluence or Rovo that moves work forward."
+ },
+ "kir26": {
+  "name": "Kiroween 2026",
+  "city": "Online",
+  "line": "Build spooky, working software with Kiro in one of four categories."
+ },
+ "ppl26": {
+  "name": "PayPal AI Hackathon",
+  "city": "Online",
+  "line": "Build a running AI app on the PayPal developer sandbox."
+ },
+ "qnx26": {
+  "name": "QNX Global Hackathon",
+  "city": "Online",
+  "line": "Write programs, drivers or tools for the QNX 8.0 real-time OS."
+ },
+ "aws26": {
+  "name": "AWS MSP AI Hackathon",
+  "city": "Online",
+  "line": "Build a production-grade Bedrock solution for managed service providers."
+ },
+ "gqc27": {
+  "name": "Verifiable Quantum Circuit Compilation",
+  "city": "Online",
+  "line": "Shrink three quantum circuits with Qualtran and AI coding agents."
+ },
+ "gem26": {
+  "name": "Gemma 4 Developer Agent Competition",
+  "city": "Online",
+  "line": "Post-train Gemma 4 into a coding agent that fixes real bugs."
+ },
+ "nfl27": {
+  "name": "NFL Big Data Bowl 2027",
+  "city": "Online",
+  "line": "Link Combine tracking data to how rookies play in the NFL."
+ },
+ "env26": {
+  "name": "Enveda CASMI 2026",
+  "city": "Online",
+  "line": "Predict small-molecule structures from LC-MS/MS spectra, ranked top 25."
+ },
+ "ntl27": {
+  "name": "Name That LLM",
+  "city": "Online",
+  "line": "Tell which of 18 language models wrote each short text."
+ },
+ "imc27": {
+  "name": "Imagine Cup 2027",
+  "city": "Online",
+  "line": "Pitch an AI startup built on at least ten Azure services."
+ },
+ "vlt26": {
+  "name": "Vultr Agent Rush Hackathon",
+  "city": "Online + Salt Lake City",
+  "line": "Build web AI agents that actually run tasks on Vultr."
+ },
+ "amd26": {
+  "name": "AMD AI League",
+  "city": "Online",
+  "line": "Earn points over six matches building browsing, coding and game agents."
+ },
+ "fbs26": {
+  "name": "#BuildHybridAI 2026",
+  "city": "Online",
+  "line": "Build a Firebase AI app that runs on device and in the cloud."
+ },
+ "dvw27": {
+  "name": "DeveloperWeek 2027 Hackathon",
+  "city": "Online + Santa Clara",
+  "line": "Build a web or mobile app from scratch, any theme."
+ },
+ "trh27": {
+  "name": "TreeHacks 2027",
+  "city": "Stanford, CA",
+  "line": "Build any hardware or software project in 36 hours at Stanford."
+ },
+ "hil27": {
+  "name": "HackIllinois 2027",
+  "city": "Urbana-Champaign, IL",
+  "line": "Pick a track and build over one weekend at UIUC."
+ },
+ "lah27": {
+  "name": "LA Hacks 2027",
+  "city": "Los Angeles",
+  "line": "Build a 36-hour project inside UCLA's Pauley Pavilion."
+ },
+ "hca27": {
+  "name": "Hack Canada 2027",
+  "city": "Toronto",
+  "line": "Write every line on site in one weekend, any topic."
+ },
+ "hly27": {
+  "name": "Hacklytics 2027",
+  "city": "Atlanta",
+  "line": "Build a data science or AI project in 36 hours at Georgia Tech."
+ },
+ "upc27": {
+  "name": "HackUPC 2027",
+  "city": "Barcelona",
+  "line": "Build any tech project in 36 hours at UPC Campus Nord."
+ },
+ "sth27": {
+  "name": "START Hack 2027",
+  "city": "St. Gallen",
+  "line": "Crack a real company case in 36 hours, then pitch it."
+ },
+ "etd27": {
+  "name": "ETHDenver 2027 / brAInstorm",
+  "city": "Denver",
+  "line": "Two days of AI hacking in Denver, with one track kept for Ethereum."
+ },
+ "bse27": {
+  "name": "Base Batches · Student Track",
+  "city": "Online + San Francisco",
+  "line": "Apply with an onchain idea for an eight-week Base accelerator."
+ },
+ "mrh27": {
+  "name": "MIT Reality Hack 2027",
+  "city": "Cambridge, MA",
+  "line": "Team up at MIT and build an XR demo in five days."
+ },
+ "pba27": {
+  "name": "Polkadot Blockchain Academy 2027",
+  "city": "Various cities",
+  "line": "Study blockchain design, cryptography and governance in person."
+ },
+ "uft27": {
+  "name": "UofTHacks 14",
+  "city": "Toronto",
+  "line": "Build a project on the yearly theme over one weekend."
+ },
+ "hic27": {
+  "name": "Huawei ICT Competition 2026–2027",
+  "city": "Shenzhen",
+  "line": "Design a real-world solution on Huawei AI for the Innovation track."
+ },
+ "cjb26": {
+  "name": "Changjiang Cup AI Protein Design Challenge",
+  "city": "Shanghai",
+  "line": "Design binders for seven targets; wet-lab KD values decide the rank."
+ },
+ "xhl26": {
+  "name": "Xinghuo Liaoyuan Fintech Marathon 2026",
+  "city": "Suzhou · Chongqing · Nanchang · Jinan",
+  "line": "Build an AI or blockchain fintech product, pitch at regional finals."
+ },
+ "ugn26": {
+  "name": "UGREEN Hackathon 2026 on AI NAS",
+  "city": "Online",
+  "line": "Write an AI skill that runs on a UGREEN NAS."
+ },
+ "hnt27": {
+  "name": "Hack-Nation 8th Global AI Hackathon",
+  "city": "Online",
+  "line": "Pick one AI challenge and ship a working product in 24 hours."
+ },
+ "col27": {
+  "name": "Colosseum Solana Spring Hackathon 2027",
+  "city": "Online",
+  "line": "Spend five weeks building a startup product on Solana."
+ },
+ "dch27": {
+  "name": "Digital China Innovation Contest 2027",
+  "city": "Fuzhou",
+  "line": "Pick a track like data security or fintech; finals in Fuzhou."
+ },
+ "gcb26": {
+  "name": "Google Cloud AI Builder Cup",
+  "city": "Online + Singapore",
+  "line": "Build a Gemini prototype on Cloud Run for one of six themes."
+ },
+ "fwv27": {
+  "name": "Campus Vibe Coding Call 2026",
+  "city": "Online",
+  "line": "Ship one work anyone can open and use; experts and public votes decide."
+ },
+ "sgl27": {
+  "name": "Build on SGLang Hackathon",
+  "city": "Online",
+  "line": "Serve an open model on one AMD GPU, then build an agent on it in 7 days."
+ },
+ "cad27": {
+  "name": "Engineering AI Challenge · CAD+",
+  "city": "Online",
+  "line": "Turn construction drawings into BIM models and editable SVG."
+ },
+ "yco27": {
+  "name": "OPC Pioneer Challenge · Yancheng",
+  "city": "Yancheng",
+  "line": "Build an AI app for factories, classrooms, media or offices."
+ },
+ "vtd27": {
+  "name": "VentureD Hackathon Shanghai 2027",
+  "city": "Shanghai",
+  "line": "Three days on hardware, future spaces or biomedicine."
+ },
+ "for27": {
+  "name": "FrontierOR Challenge",
+  "city": "Online",
+  "line": "Let an agent write and improve optimization algorithms by itself."
+ },
+ "clj27": {
+  "name": "Sky's the Limit · Cloud9 x JetBrains",
+  "city": "Online",
+  "line": "Build scouting tools or a booth game for a pro esports team."
+ },
+ "twv27": {
+  "name": "Twilio Voice AI Hackathon",
+  "city": "Online",
+  "line": "Build a voice agent that answers real phone calls."
+ }
+}
